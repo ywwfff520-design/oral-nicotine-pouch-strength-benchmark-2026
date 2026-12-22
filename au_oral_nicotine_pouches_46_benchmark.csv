@@ -1,0 +1,47 @@
+sku_key,brand,flavour,flavour_family,mg_label,portions_per_tin,portion_mass_g,nicotine_mg_per_pouch,nicotine_mg_per_g,dot_rating_1to6,moisture_format,cooling_tingle_1to5,sweetness_1to5,tartness_1to5,strength_tier,sensory_notes
+zyn-sour-ruby-9mg,ZYN,Sour Ruby,fruit,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,3,3,4,Balanced Core (9mg),Tart Ruby Red Berry & Zesty Citrus Snap
+zyn-skittles-9mg,ZYN,Skittles,drinks-dessert,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,2,5,3,Balanced Core (9mg),Chewy Rainbow Fruit Candy Medley
+zyn-fizzy-cola-9mg,ZYN,Fizzy Cola,drinks-dessert,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,3,4,2,Balanced Core (9mg),Effervescent Soda Fountain Cola & Warm Spice
+zyn-apple-mint-9mg,ZYN,Apple Mint,mint,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,4,3,3,Balanced Core (9mg),Crunchy Granny Smith Apple & Clean Leaf Mint
+zyn-peach-bellini-9mg,ZYN,Peach Bellini,fruit,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,2,4,2,Balanced Core (9mg),Sparkling Vineyard White Peach & Light Fizz
+zyn-cool-frost-9mg,ZYN,Cool Frost,mint,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,5,1,1,Balanced Core (9mg),Sharp Winter Peppermint & Crisp Cooling
+zyn-juicy-peach-11mg,ZYN,Juicy Peach,fruit,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,3,4,2,High-Output (11mg),Lush Orchard Nectarine Peach & Cool Exhale
+zyn-black-cherry-9mg,ZYN,Black Cherry,fruit,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,2,4,3,Balanced Core (9mg),Velvety Dark Cherry & Subtle Tart Skin
+zyn-red-fruits-9mg,ZYN,Red Fruits,fruit,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,2,3,3,Balanced Core (9mg),"Ripe Strawberry, Redcurrant & Raspberry Fusion"
+zyn-citrus-11mg,ZYN,Citrus,citrus,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,3,2,4,High-Output (11mg),"Bright Lemon, Lime Zest & Mandarin Oil"
+zyn-cola-ice-11mg,ZYN,Cola Ice,drinks-dessert,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,4,3,2,High-Output (11mg),Iced Caramel Cola & Brisk Menthol Bite
+zyn-cool-watermelon-11mg,ZYN,Cool Watermelon,fruit,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,4,4,1,High-Output (11mg),Chilled Pink Watermelon Slice & Arctic Finish
+zyn-strawberry-cake-11mg,ZYN,Strawberry Cake,drinks-dessert,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,1,5,1,High-Output (11mg),Whipped Vanilla Sponge & Sweet Berry Glaze (Zero Menthol)
+zyn-miami-mint-11mg,ZYN,Miami Mint,mint,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,4,3,2,High-Output (11mg),Coastal Sweet Spearmint & Subtle Citrus Lift
+zyn-spearmint-9mg,ZYN,Spearmint,mint,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,3,2,1,Balanced Core (9mg),Classic Mild Garden Spearmint & Clean Palate
+zyn-fresh-mint-6-5mg,ZYN,Fresh Mint,mint,6.5mg,20,0.65,6.5,10.4,2,Dry-Touch Slim,3,2,1,Light Entry (6mg-6.5mg),Gentle Everyday Peppermint & Smooth Chill
+zyn-peach-mango-11mg,ZYN,Peach Mango,fruit,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,2,4,2,High-Output (11mg),Sun-Ripened Mango Pulp & Juicy Yellow Peach
+zyn-cool-mint-11mg,ZYN,Cool Mint,mint,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,5,1,1,High-Output (11mg),Pure Arctic Peppermint & Brisk Gum Tingle
+zyn-banana-milkshake-9mg,ZYN,Banana Milkshake,drinks-dessert,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,2,5,1,Balanced Core (9mg),Creamy Blended Banana & Soft Vanilla Bean
+zyn-red-bull-6mg,ZYN,Red Bull,drinks-dessert,6mg,20,0.65,6.0,9.6,2,Dry-Touch Slim,3,4,3,Light Entry (6mg-6.5mg),Crisp Energy Beverage Zing & Subtle Ice
+zyn-exotic-mango-9mg,ZYN,Exotic Mango,fruit,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,2,4,2,Balanced Core (9mg),Sweet Tropical Kensington Mango Nectar
+zyn-sour-ruby-11mg,ZYN,Sour Ruby,fruit,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,3,3,5,High-Output (11mg),Stepped-Up 11mg Tart Ruby Berry & Citrus Punch
+zyn-apple-mint-11mg,ZYN,Apple Mint,mint,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,4,3,3,High-Output (11mg),Extra-Crisp Green Apple & Frosted Spearmint
+zyn-lemon-passionfruit-11mg,ZYN,Lemon Passionfruit,citrus,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,3,3,4,High-Output (11mg),Tangy Tropical Passionfruit & Crushed Lemon
+zyn-wintergreen-6mg,ZYN,Wintergreen,mint,6mg,20,0.65,6.0,9.6,2,Dry-Touch Slim,3,2,1,Light Entry (6mg-6.5mg),Aromatic Evergreen Mint & Mild Refreshment
+zyn-lychee-ice-11mg,ZYN,Lychee Ice,fruit,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,4,4,2,High-Output (11mg),Perfumed White Lychee Flesh & Crisp Chill
+zyn-pineapple-coconut-9mg,ZYN,Pineapple Coconut,fruit,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,2,4,2,Balanced Core (9mg),Island Pineapple Ring & Silky Coconut Milk
+zyn-menthol-ice-13-5mg,ZYN,Menthol Ice,mint,13.5mg,20,0.65,13.5,20.8,5,Dry-Touch Slim,5,1,1,Peak ZYN (13.5mg-15mg),Crystal Menthol Surge for Heavy Daily Users
+zyn-lemon-tea-11mg,ZYN,Lemon Tea,drinks-dessert,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,3,2,3,High-Output (11mg),Chilled Ceylon Black Tea & Zesty Lemon Wedge
+zyn-grape-ice-11mg,ZYN,Grape Ice,fruit,11mg,20,0.65,11.0,16.9,4,Dry-Touch Slim,4,4,2,High-Output (11mg),Juicy Purple Table Grape & Frosty Finish
+zyn-wintergreen-15mg,ZYN,Wintergreen,mint,15mg,20,0.65,15.0,23.1,5,Dry-Touch Slim,4,2,1,Peak ZYN (13.5mg-15mg),Top-Tier 15mg Bold Wintergreen & Deep Tingle
+zyn-straw-nana-9mg,ZYN,Straw Nana,drinks-dessert,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,2,4,1,Balanced Core (9mg),Smooth Strawberry & Ripe Banana Smoothie
+zyn-citrus-9mg,ZYN,Citrus,citrus,9mg,20,0.65,9.0,14.3,3,Dry-Touch Slim,3,2,4,Balanced Core (9mg),Crisp Everyday Lemon-Lime & Orange Peel
+velo-zest-flame-10mg,VELO,Zest Flame,citrus,10mg,20,0.7,10.0,14.3,3,Scandinavian Moist Slim,4,2,4,Daily Strong (10mg-11mg),Tangy Orange-Lime Zest with Warming Ginger-Spice Bite
+velo-cool-storm-10-9mg,VELO,Cool Storm,mint,10.9mg,20,0.7,10.9,15.6,4,Scandinavian Moist Slim,5,1,1,Daily Strong (10mg-11mg),Punchy Nordic Peppermint & Brisk Menthol Rush
+velo-breezy-mango-11mg,VELO,Breezy Mango,fruit,11mg,20,0.7,11.0,15.7,4,Scandinavian Moist Slim,2,4,2,Daily Strong (10mg-11mg),"Nectar-Rich Mango, Passionfruit & Mandarin Twist"
+velo-max-freeze-17mg,VELO,Max Freeze,mint,17mg,20,0.7,17.0,24.3,6,Scandinavian Moist Slim,5,1,1,Maximum Chill (17mg),Full 6-Dot 17mg Sub-Zero Peppermint & Ice Blast
+velo-lime-flame-10mg,VELO,Lime Flame,citrus,10mg,20,0.7,10.0,14.3,3,Scandinavian Moist Slim,3,2,4,Daily Strong (10mg-11mg),Crushed Green Lime Zest & Subtle Warming Tingle
+velo-freeze-10-9mg,VELO,Freeze,mint,10.9mg,20,0.7,10.9,15.6,4,Scandinavian Moist Slim,5,1,1,Daily Strong (10mg-11mg),Sharp Arctic Menthol & Crisp Peppermint Oil
+velo-icy-berries-10mg,VELO,Icy Berries,fruit,10mg,20,0.7,10.0,14.3,3,Scandinavian Moist Slim,4,3,3,Daily Strong (10mg-11mg),"Wild Forest Blueberry, Blackberry & Cool Mint"
+velo-witty-spearmint-11mg,VELO,Witty Spearmint,mint,11mg,20,0.7,11.0,15.7,4,Scandinavian Moist Slim,3,3,1,Daily Strong (10mg-11mg),Smooth Sweet Leaf Spearmint & Clean Mouthfeel
+velo-polar-mint-11mg,VELO,Polar Mint,mint,11mg,20,0.7,11.0,15.7,4,Scandinavian Moist Slim,4,2,1,Daily Strong (10mg-11mg),Bright Glacial Spearmint & Long-Lasting Freshness
+pablo-strawberry-cheesecake-50mg,Pablo,Strawberry Cheesecake,drinks-dessert,50mg,20,0.6,30.0,50.0,6,High-Potency Moist Slim,2,4,2,Seasoned Extreme (50mg/g · ~30mg/pouch),"Baked Vanilla Cheesecake, Berry Compote & Graham Crust"
+pablo-bubble-gum-50mg,Pablo,Bubble Gum,drinks-dessert,50mg,20,0.6,30.0,50.0,6,High-Potency Moist Slim,2,5,1,Seasoned Extreme (50mg/g · ~30mg/pouch),Nostalgic Sweet Pink Bubblegum & High-Impact Kick
+pablo-grape-ice-50mg,Pablo,Grape Ice,fruit,50mg,20,0.6,30.0,50.0,6,High-Potency Moist Slim,5,3,2,Seasoned Extreme (50mg/g · ~30mg/pouch),Concentrated Dark Concord Grape & Sub-Zero Menthol
+pablo-pear-50mg,Pablo,Pear,fruit,50mg,20,0.6,30.0,50.0,6,High-Potency Moist Slim,3,3,2,Seasoned Extreme (50mg/g · ~30mg/pouch),Crisp Green Orchard Pear & Refreshing Cool Finish
