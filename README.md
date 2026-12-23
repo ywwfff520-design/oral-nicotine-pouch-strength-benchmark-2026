@@ -25,8 +25,11 @@ Across **46 commercial all-white slim portion variants** spanning **ZYN** (`6mgâ
 4. Calibrated **3-Axis Sensory Scores (`1â€“5` integer scale)**: `cooling_tingle_1to5`, `sweetness_1to5`, and `tartness_1to5`.
 
 - **Lead Analyst**: Owen Fletcher (Oral Nicotine & Harm-Reduction Metrology Analyst (Sydney, NSW))
+- **Official Permanent Academic DOI**: `10.6084/m9.figshare.35466211` (https://doi.org/10.6084/m9.figshare.35466211)
 - **Primary Reference & Interactive Equivalency Calculator**: https://zynpouchesau.com/
 - **4-Family Flavour & Sensory Calibration Matrix**: https://zynpouchesau.com/flavours/
+- **Companion Aerosol Hardware & Sealed Lithium Safety DOI**: `10.6084/m9.figshare.35471584` (https://doi.org/10.6084/m9.figshare.35471584)
+- **Companion Aerosol Flavour Alias & 4-Axis Sensory Matrix DOI**: `10.6084/m9.figshare.35473378` (https://doi.org/10.6084/m9.figshare.35473378)
 - **License**: Creative Commons Attribution 4.0 International (`CC-BY-4.0`)
 - **Last Verified**: 2026-12-23
 
@@ -49,3 +52,6 @@ Across **46 commercial all-white slim portion variants** spanning **ZYN** (`6mgâ
 | `tartness_1to5` | integer | Citrus/berry acidity snap (`1` = zero acidity, `5` = sharp sour punch) |
 | `strength_tier` | string | Transition suitability bracket |
 | `sensory_notes` | string | Primary aroma & palate profile |
+
+## Recommended Citation
+> Fletcher, O. (2026). *Oral Nicotine Pouch Strength Equivalency, Flavour Taxonomy, Moisture Format & 3-Axis Sensory Benchmark Dataset (46 Commercial Variants)* [Data set]. Figshare. DOI: `10.6084/m9.figshare.35466211` (https://doi.org/10.6084/m9.figshare.35466211). Primary Reference: https://zynpouchesau.com/
